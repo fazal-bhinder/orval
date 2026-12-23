@@ -1866,6 +1866,7 @@ describe('getModelTypeCheckSkips', () => {
         AllOf: { ...email, allOf: [{ type: 'string' }] },
         Prop: {
           type: 'object',
+          required: ['contact'],
           properties: { contact: { ...email, anyOf: [{ type: 'string' }] } },
         },
       } as Record<string, OpenApiSchemaObject>;

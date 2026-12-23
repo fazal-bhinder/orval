@@ -7819,7 +7819,7 @@ describe('generateZodValidationSchemaDefinition`', () => {
                   format: 'email',
                   const: 'a@b.co',
                   ...extra,
-                },
+                } as OpenApiSchemaObject,
               },
             },
           },
